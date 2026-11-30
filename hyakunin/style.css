@@ -1,0 +1,19 @@
+:root { --bg:#F7F1E3; --card:#FDFAF2; --ink:#2A231E; --sub:#6B6158; --line:#D5CCB8; --accent:#C63E28; --pine:#2E6149; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17130F; --card:#221C17; --ink:#EFE8DA; --sub:#B3A898; --line:#3A3129; --accent:#EE7155; --pine:#7FBF9F; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; line-height:1.85; }
+main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+.brand { display:inline-flex; align-items:center; gap:10px; color:var(--accent); font-weight:700; font-size:15px; text-decoration:none; }
+.brand img { width:32px; height:32px; border-radius:8px; }
+h1 { font-size:28px; margin:14px 0 6px; }
+h2 { font-size:19px; margin:36px 0 8px; border-left:4px solid var(--pine); padding-left:10px; }
+p, li { font-size:16px; }
+li { margin-bottom:6px; }
+.sub { color:var(--sub); font-size:14px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px 24px; margin:18px 0; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; vertical-align:top; padding:10px 6px; border-bottom:1px solid var(--line); font-size:15px; }
+th { width:34%; color:var(--sub); font-weight:600; }
+a { color:var(--accent); }
+nav { margin-top:44px; font-size:14px; } nav a { margin-right:16px; }
+footer { margin-top:36px; color:var(--sub); font-size:12px; }
